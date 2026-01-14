@@ -90,3 +90,7 @@ An online controller tracks the pre-computed reference in the presence of distur
 2. **Run Part 1:** Open `project1.ipynb` and run the cells for Part 1 to generate the optimal flipping trajectory.
 3. **Run Part 2:** Run the MPC cells to simulate the quadrotor tracking the flip under disturbances.
 4. **Visualize:** The notebook automatically generates an HTML5 video of the quadrotor performing the maneuver using `quadrotor.animate_robot`.
+
+## 👏 Acknowledgments
+* **Base Simulation Code:** The `quadrotor.py` module, including the dynamics engine and animation utilities, was provided by the course instructor.
+* **Controller Implementation:** The SQP solver, MPC logic, and trajectory optimization algorithms in `SQP_MPC_2d_quadrotor_flip.ipynb` were developed by Rachna Kadam.
